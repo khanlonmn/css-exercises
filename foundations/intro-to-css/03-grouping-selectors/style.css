@@ -1,1 +1,15 @@
-/* Add CSS Styling */
+/* style.css */
+
+.first {
+    background-color: rgb(7, 7, 7);
+    color: rgb(248, 245, 245);
+}
+
+.second {
+    background-color: hsl(49, 84%, 54%);
+}
+
+.font-attributes {
+    font-size: 28px;
+    font-family: "Helvetica", "Times New Roman", sans-serif;
+}
