@@ -1,1 +1,20 @@
-/* Add CSS Styling */
+/* style.css */
+.odd-element {
+    background-color: rgb(230, 159, 159);
+    font-family: "Verdana", "DejaVu Sans", sans-serif;
+}
+
+.odd-extra {
+    font-size: 24px;
+}
+
+#second {
+    color: #103ebd;
+    font-size: 36px;
+}
+
+#fourth {
+    background-color: hsl(91, 60%, 75%);
+    font-size: 24px;
+    font-weight: bold;
+}
